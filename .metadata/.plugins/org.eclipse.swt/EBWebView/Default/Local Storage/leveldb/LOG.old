@@ -1,2 +1,3 @@
-2025/10/08-10:50:16.624 4b94 Creating DB C:\Users\Aniket.Patil\Documents\kafka\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb since it was missing.
-2025/10/08-10:50:16.709 4b94 Reusing MANIFEST C:\Users\Aniket.Patil\Documents\kafka\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2025/10/08-14:56:36.086 3e60 Reusing MANIFEST C:\Users\Aniket.Patil\Documents\kafka\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2025/10/08-14:56:36.100 3e60 Recovering log #3
+2025/10/08-14:56:36.105 3e60 Reusing old log C:\Users\Aniket.Patil\Documents\kafka\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
