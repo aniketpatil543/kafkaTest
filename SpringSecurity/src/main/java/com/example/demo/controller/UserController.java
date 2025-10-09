@@ -19,19 +19,16 @@ public class UserController {
     }
 
 	@GetMapping("/user")
-    @PreAuthorize("hasRole('USER')")
     public String userEndpoint() {
         return "User content!";
     }
 
     @GetMapping("/admin")
-    @PreAuthorize("hasRole('ADMIN')")
     public String adminEndpoint() {
         return "Admin content!";
     }
     
     @GetMapping("/developer")
-    @PreAuthorize("hasRole('DEVELOPER')")
     public String developerEndpoint() {
         return "Developer content!";
     }
